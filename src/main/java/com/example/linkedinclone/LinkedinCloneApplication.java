@@ -8,6 +8,7 @@ public class LinkedinCloneApplication {
 
     public static void main(String[] args) {
         SpringApplication.run(LinkedinCloneApplication.class, args);
+        System.out.println("Linkedin clone application started");
     }
 
 }
